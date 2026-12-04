@@ -1,0 +1,15 @@
+.top-section {
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 10px;
+}
+img{
+    width: 220px;
+    height: auto;
+    display: block;
+}
+.section {
+    background-color: rgba(250, 235, 215, 0.914);
+    padding: 20px;
+    border-radius: 10px;
+}
